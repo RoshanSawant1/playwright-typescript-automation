@@ -1,0 +1,13 @@
+{
+    "title": "Mr.",
+    "legalFirstName": "Test",
+    "legalLastName": "Qa",
+    "email": "testQa",
+    "phoneNumber": "98765432122",
+    "sexAtBirth": "Male",
+    "day": "01",
+    "month": "Jan",
+    "year": "1990",
+    "password": "Test@1234",
+    "dateOfBirth": "2002-04-04T00:00:00.000Z"
+}
